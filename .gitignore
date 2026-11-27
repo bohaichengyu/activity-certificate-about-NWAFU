@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 打包产物
+dist/
+build/
+*.spec
+
+# 本地配置
+config.json
+
+# 模板与样例：含单位/个人信息，绝不入库
+assets/template.docx
+tests/sample_expected.docx
+tests/_work/
+tests/fixtures/
+*.pdf
+
+# 编辑器
+.idea/
+.vscode/
+.DS_Store
